@@ -1,63 +1,59 @@
-# Blazor Server DataGrid with Row Drag and Drop
-
-A demonstration project showcasing how to implement row drag and drop functionality in a [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) using a custom data adaptor. This example provides a complete, production-ready implementation with sorting, filtering, paging, and data management capabilities.
+# Syncfusion Blazor Server DataGrid - Row Drag and Drop with CustomAdaptor
 
 ## Overview
 
-This project demonstrates advanced row drag and drop interactions with the Blazor DataGrid component. By implementing a custom adaptor, the application automatically triggers batch update operations when users reorder rows, enabling sophisticated data manipulation without complex client-server communication patterns.
-
-The sample includes:
-- Real-time row reordering with visual feedback
-- Custom data adaptor implementation with full CRUD operations
-- Batch update handling for multiple row changes
-- Data virtualization for efficient rendering of large datasets
-- Integrated sorting, filtering, and paging capabilities
+This sample demonstrates row drag-and-drop functionality within a Syncfusion [Blazor DataGrid](https://www.syncfusion.com/blazor-components/blazor-datagrid) using a CustomAdaptor as the data source layer. The implementation is designed to support reordering records inside the same Grid and processing the updated record positions through the adaptor's batch update workflow. When a row is moved, the Grid sends the reordered record information to the CustomAdaptor, enabling the underlying collection to be updated and synchronized with the new order. This sample is useful for applications that require user-controlled row sequencing while maintaining custom server-side or in-memory data processing logic.
 
 ## Key Features
 
-- **Row Drag and Drop**: Drag rows to reorder them within the grid
-- **Custom Data Adaptor**: Full control over data operations with Read, Insert, Update, Remove, and BatchUpdate methods
-- **Sorting & Filtering**: Built-in capabilities for data organization
-- **Paging**: Efficient data loading with configurable page sizes
-- **Data Virtualization**: Fast rendering of large datasets
-- **Reactive Updates**: Automatic UI synchronization with data changes
+- Demonstrates row drag-and-drop operations within a single Syncfusion Blazor DataGrid.
+- Uses a CustomAdaptor implementation as the Grid data source.
+- Processes reordered records through the CustomAdaptor batch update workflow.
+- Demonstrates handling of the inserted record position after a drag-and-drop operation.
+- Uses project assets contained within the `Pages` and `Data` folders to support Grid rendering and data processing.
 
-## Getting Started
+## Prerequisites
 
-### Prerequisites
+* Visual Studio 2022 or Visual Studio Code
+* .NET SDK compatible with the project's target framework
 
-* [.NET SDK 10.0](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) or later
-* [Visual Studio 2022](https://visualstudio.microsoft.com/vs/) or later
-* [Visual Studio Code](https://code.visualstudio.com/)
+## How to Run the Project
 
-### Clone the Repository
+**Visual Studio 2022**
+
+1. Clone or download the repository.
+2. Open the solution file: `DragandDropWithCustomAdaptor.sln`
+3. Restore NuGet packages.
+4. Set the startup project to: `DragandDropWithCustomAdaptor` 
+5. Build the solution.
+6. Run the application using `Ctrl+F5`.
+
+**Visual Studio Code**
+
+1. Open the repository folder in Visual Studio Code.
+2. Open the integrated terminal.
+3. Navigate to the folder containing `DragandDropWithCustomAdaptor.csproj`.
 
 ```bash
-git clone https://github.com/SyncfusionExamples/EJ2-DataGrid-BlazorServer-Drag-and-Drop-CustomAdaptor.git
-cd DragandDropWithCustomAdaptor
+dotnet restore
 ```
 
-### Run with Visual Studio
-
-1. Open the solution file using Visual Studio 2022 or later.
-2. Restore the NuGet packages by rebuilding the solution.
-3. Build the project to ensure there are no compilation errors.
-4. Run the project.
-
-### Run with .NET CLI
-
 ```bash
-# Restore dependencies
-dotnet restore
-
-# Run the project
 dotnet run
 ```
+4. Open the URL displayed by the ASP.NET Core host in your browser.
 
-## References
+## Project Structure
 
-**Documentation**: 
-* https://blazor.syncfusion.com/documentation/datagrid/row-drag-and-drop
-* https://blazor.syncfusion.com/documentation/datagrid/connecting-to-adaptors/custom-adaptor
+`Pages/` — contains the Blazor page that hosts the DataGrid row drag-and-drop sample implementation.
+`Data/` — contains the CustomAdaptor implementation, sample data source logic, and supporting data models used during row reordering.
 
-**Online example**: https://blazor.syncfusion.com/demos/datagrid/row-drag-and-drop?theme=bootstrap5
+## Support and Feedback
+
+- For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
+- To report an issue specific to this sample, open a GitHub issue in this repository.
+- Official Syncfusion DataGrid row drag-and-drop documentation: https://help.syncfusion.com/grid-sdk/blazor/data-grid/row-drag-and-drop
+
+## License
+
+This is a Syncfusion sample project provided to demonstrate product usage. Review the [Syncfusion license terms](https://www.syncfusion.com/sales/pricing?category=ui-components) before using Syncfusion components in your own applications.
