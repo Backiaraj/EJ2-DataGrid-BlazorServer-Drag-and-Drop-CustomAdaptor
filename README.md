@@ -46,11 +46,6 @@ dotnet run
 
 Open the URL displayed in the terminal after the application starts.
 
-## Project structure
-
-`Pages/` — contains the Blazor page that hosts the DataGrid row drag-and-drop sample implementation.
-`Data/` — contains the CustomAdaptor implementation, sample data source logic, and supporting data models used during row reordering.
-
 ## Support and feedback
 
 - For general product questions, visit the [Syncfusion Community Forum](https://www.syncfusion.com/forums) or [Syncfusion Support](https://www.syncfusion.com/support).
